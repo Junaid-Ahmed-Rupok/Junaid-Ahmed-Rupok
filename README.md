@@ -6,7 +6,8 @@
 <a href="https://www.linkedin.com/in/sarder-junaid-ahmed-059b68240/"><b>LINKEDIN</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
 <a href="mailto:junaidahmedrupok@gmail.com"><b>EMAIL</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
 <a href="#writing"><b>PAPERS</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/"><b>RETRO SITE</b></a>
+<a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/"><b>RETRO SITE</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+<a href="https://www.fiverr.com/junaid_rupok"><b>HIRE ME</b></a>
 </sub>
 </p>
 
@@ -122,6 +123,8 @@ I work on **causal machine learning** and **trustworthy AI**: models that reason
 **Always** — Free tutoring for underprivileged students: 10+ taught, four mentored into RUET / BUET / CUET, five guided to perfect board-exam GPAs.
 
 **Before the math** — a radio mic. I wrote and hosted a weekly late-night suspense show on Radio Kothabondhu, published a Bengali poetry collection (*Sob Odvuture*, 54 poems), and wrote and sang a few songs of my own. Storytelling and statistics turn out to want the same thing: something worth trusting.
+
+**Freelance** — I take on machine learning, AI chatbot, data analysis and research-experiment projects. [Hire me on Fiverr](https://www.fiverr.com/junaid_rupok).
 
 <sub>B.Sc. CSE, RUET &nbsp;·&nbsp; HSC / SSC 5.00 / 5.00 &nbsp;·&nbsp; IELTS 7.0</sub>
 
