@@ -77,17 +77,17 @@ I work on **causal machine learning** and **trustworthy AI**: models that reason
 - **RMA-BO: Regret-Minimizing Adaptive Bayesian Optimization**<br/>
   <sub>S.J. Ahmed, M.T. Islam Nahian, M.H.R. Kwoshik · SPECTRA 2026 · oral · [DOI](https://doi.org/10.5281/zenodo.21194394)</sub>
 - **Environmental Livability Assessment via Adaptive Bootstrap-Retrained SHAP and Statistically-Constrained Pareto Counterfactuals: A Cross-National Analysis**<br/>
-  <sub>S.J. Ahmed, M.T. Islam Nahian, M.H.R. Kwoshik · IEEE SPICSCON 2026, BAUET · presented · IEEE Xplore</sub>
+  <sub>S.J. Ahmed, M.T. Islam Nahian, M.H.R. Kwoshik · IEEE SPICSCON 2026, BAUET · presented · IEEE Xplore · [Code](https://github.com/Junaid-Ahmed-Rupok/country_environmental_livability_2019)</sub>
 - **Machine Learning for Crime Classification: A Fairness-Aware Approach to Class Imbalance**<br/>
-  <sub>S.J. Ahmed, M.H.R. Kwoshik, M.T. Islam Nahian · IEEE SPICSCON 2026, BAUET · presented · IEEE Xplore · conference version of the journal article</sub>
+  <sub>S.J. Ahmed, M.H.R. Kwoshik, M.T. Islam Nahian · IEEE SPICSCON 2026, BAUET · presented · IEEE Xplore · conference version of the journal article · [Code](https://github.com/Junaid-Ahmed-Rupok/__crime_project)</sub>
 - **DeepEnMap: Ordinal-Aware Multi-Modal Deep Learning for Energy Poverty Risk Mapping**<br/>
-  <sub>S.J. Ahmed · IEMIS 2026, UBC Vancouver · accepted · Springer LNNS</sub>
+  <sub>S.J. Ahmed · IEMIS 2026, UBC Vancouver · accepted · Springer LNNS · [Code](https://github.com/Junaid-Ahmed-Rupok/DeepEnMap)</sub>
 - **Density-Decoupled, Mask-Ablated Segmentation-Guided Diffusion for Controllable Mammography Synthesis: A Preliminary Study**<br/>
   <sub>S.J. Ahmed · IEMIS 2026, UBC Vancouver · accepted · Springer LNNS</sub>
 - **Auditing, Not Predicting: A Causal Bias-Decomposition Framework for Clinical Fairness, and a Cautionary Tale of Representation Collapse in A-ICF**<br/>
-  <sub>S.J. Ahmed · IEEE OMLET 2026 · accepted · poster · IEEE Xplore</sub>
+  <sub>S.J. Ahmed · IEEE OMLET 2026 · accepted · poster · IEEE Xplore · [Code](https://github.com/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness)</sub>
 - **FAI: Feature-Wise Adaptive Imputation via Downstream-Aware Method Selection**<br/>
-  <sub>S.J. Ahmed · ICISET 2026 · accepted (~27% acceptance) · oral</sub>
+  <sub>S.J. Ahmed · ICISET 2026 · accepted (~27% acceptance) · oral · [Code](https://github.com/Junaid-Ahmed-Rupok/FAI-Feature-Wise-Adaptive-Imputation)</sub>
 - **Conformal Influence-Driven Realignment (CIDR): A Framework for Restoring Model Reliability under Distribution Shift**<br/>
   <sub>S.J. Ahmed · IEEE CSDE 2026 · presented</sub>
 - **CalForget: Calibration-Driven Selective Forgetting via Conformal Influence Attribution**<br/>
