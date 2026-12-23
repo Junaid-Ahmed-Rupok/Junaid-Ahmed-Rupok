@@ -9,7 +9,7 @@
 <a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/"><b>Retro site</b></a>
 </p>
 
-<img src="./assets/moire.svg" width="100%" alt="Two sets of plain circles. The pattern is in neither. Data does this too. I work on telling a real cause from a pattern that only looks like one." />
+<img src="./assets/wheel.svg" width="100%" alt="Eight dots look like a rolling wheel, but each one only moves in a straight line. Your brain made the wheel up. Machine learning models do the same with data. I build the tests that catch them." />
 
 I'm Sarder Junaid Ahmed, a Research Assistant at the Center for Artificial Intelligence and Robotics (CAIR), Southeast University, Dhaka. I build models that reason about cause and effect, say how sure they are, treat people fairly, and give the same answer on someone else's machine.
 
@@ -131,4 +131,10 @@ Open now:
 
 <br/>
 
-<a href="mailto:junaidahmedrupok@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Still looking? Write to me. junaidahmedrupok@gmail.com" /></a>
+## One last thing before you go
+
+<img src="./assets/spiral.svg" width="100%" alt="A turning spiral. Stare at the gold dot for 20 seconds, then look at your hand." />
+
+<p align="center"><sub>Your hand should seem to swell or ripple. It is called the motion aftereffect. Skip this one if moving patterns make you dizzy or unwell.</sub></p>
+
+<a href="mailto:junaidahmedrupok@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Your eyes were fooled twice. Your model shouldn't be. Write to junaidahmedrupok@gmail.com" /></a>

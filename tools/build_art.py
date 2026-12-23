@@ -88,26 +88,30 @@ def hero():
     save("hero.svg", W, H, "Junaid Ahmed. Causal machine learning and trustworthy AI. Dhaka, Bangladesh.", css, body)
 
 
-# ---------------------------------------------------------------- moire
-def rings(n, step, sw, color):
-    return "".join(f'<circle r="{step*(i+.5):.1f}" stroke-width="{sw}" stroke="{color}"/>' for i in range(n))
-
-
-def moire():
-    W, H = 1200, 520
-    css = ("@keyframes ox{from{transform:translateX(-46px)}to{transform:translateX(46px)}}"
-           "@keyframes oy{from{transform:translateY(-34px)}to{transform:translateY(34px)}}"
-           ".x{animation:ox 11s cubic-bezier(.37,0,.63,1) infinite alternate}"
-           ".y{animation:oy 7s cubic-bezier(.37,0,.63,1) infinite alternate}")
-    body = (f'<defs><clipPath id="d"><circle cx="280" cy="260" r="410"/></clipPath></defs><g clip-path="url(#d)"><g transform="translate(280 260)" fill="none">{rings(52, 11, 4.6, WHITE)}'
-            f'<g class="x"><g class="y">{rings(56, 11, 4.6, WHITE)}</g></g></g></g>')
-    y = 142
-    for s, c in (("Two sets of", WHITE), ("plain circles.", WHITE), ("The pattern is", GOLD), ("in neither.", GOLD)):
-        body += t(BOLD, s, 43, 752, y, c); y += 56
-    for i, s in enumerate(("Data does this too. I work on", "telling a real cause from a", "pattern that only looks like one.")):
-        body += t(TEXT, s, 28, 752, 384 + i * 38, LILAC)
-    save("moire.svg", W, H, "Two sets of plain circles. The pattern is in neither. Data does this too. "
-         "I work on telling a real cause from a pattern that only looks like one.", css, body)
+# ---------------------------------------------------------------- the wheel that isn't there
+def wheel():
+    """Eight dots, each sliding on its own straight line, read as one rolling wheel. Every 18 s the lines appear."""
+    W, H, R, n, half = 1200, 600, 236, 8, 2.4
+    ease = "cubic-bezier(.3642,0,.6358,1)"
+    css = (f"@keyframes s{{from{{transform:translateX(-{R}px)}}to{{transform:translateX({R}px)}}}}"
+           f".s{{animation:s {half}s {ease} infinite alternate}}"
+           "@keyframes on{0%,44%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}"
+           "@keyframes off{0%,42%{opacity:1}47%,96%{opacity:0}100%{opacity:1}}"
+           ".on{animation:on 18s linear infinite}.off{opacity:0;animation:off 18s linear infinite}")
+    lines = dots = ""
+    for j in range(n):
+        turn, lag = f'transform="rotate({180*j/n})"', f'style="animation-delay:{-half*j/n:.3f}s"'
+        lines += f'<path {turn} d="M-{R} 0H{R}" stroke="{GOLD if j == 0 else "#5a52ff"}" stroke-width="{7 if j == 0 else 4}" stroke-linecap="round"/>'
+        dots += f'<g {turn}><circle class="s" {lag} r="23" fill="{WHITE}"/></g>'
+    dots += f'<g class="on"><circle class="s" r="23.5" fill="{GOLD}"/></g>'
+    body = f'<g transform="translate(300 300)"><circle r="{R+30}" fill="{BLUE}"/><g class="on">{lines}</g>{dots}</g>'
+    say = lambda rows, c: "".join(t(BOLD, r, 43, 632, 200 + i * 58, c) for i, r in enumerate(rows))
+    body += f'<g class="off">{say(("You see a", "wheel rolling."), WHITE)}{t(TEXT, "Keep watching.", 26, 632, 326, LILAC)}</g>'
+    why = "".join(t(SEMI if i == 2 else TEXT, r, 26, 632, 326 + i * 42, WHITE if i == 2 else LILAC) for i, r in enumerate(
+        ("Your brain made it up in a moment.", "Machine learning models do this with data.", "I build the tests that catch them.")))
+    body += f'<g class="on">{say(("There is no wheel.", "Only straight lines."), GOLD)}{why}</g>'
+    save("wheel.svg", W, H, "Eight dots look like a rolling wheel, but each one only moves in a straight line. Your brain made the "
+         "wheel up. Machine learning models do the same with data. I build the tests that catch them.", css, body)
 
 
 # ---------------------------------------------------------------- pendulum wave: one bob per paper
@@ -216,24 +220,34 @@ def cards():
          f'<rect width="600" height="196" fill="{GOLD}"/><g transform="translate(300 98)"><g style="animation:r 12s linear infinite">{disc}</g></g>', True)
 
 
-# ---------------------------------------------------------------- closing spiral
+# ---------------------------------------------------------------- motion aftereffect, then the ask
 def spiral():
-    W, H, arms = 1200, 520, 5
-    b = .30
+    W, H, cy, arms, b = 1200, 760, 320, 6, .30
     d = ""
     for a in range(arms):
         off = 2 * math.pi * a / arms
         def pt(th, o):
             r = 5 * math.exp(b * th); return f"{r*math.cos(th+o):.1f} {r*math.sin(th+o):.1f}"
-        ths = [k * .08 for k in range(0, 244)]
+        ths = [k * .08 for k in range(0, 250)]
         d += "M" + "L".join(pt(x, off) for x in ths) + "L" + "L".join(pt(x, off + math.pi / arms) for x in reversed(ths)) + "Z"
-    body = (f'<g transform="translate(600 260)"><path d="{d}" fill="#3a31ff" style="animation:r 26s linear infinite"/></g>'
-            f'<rect x="150" y="150" width="900" height="220" rx="110" fill="{DEEP}"/>'
-            + t(BOLD, "Still looking? Write to me.", 45, 600, 252, WHITE, "middle")
-            + t(SEMI, "junaidahmedrupok@gmail.com", 34, 600, 316, GOLD, "middle"))
-    save("footer.svg", W, H, "Still looking? Write to me. junaidahmedrupok@gmail.com", "@keyframes r{to{transform:rotate(-360deg)}}", body)
+    body = (f'<g transform="translate(600 {cy})"><path d="{d}" fill="{LILAC}" style="animation:r 9s linear infinite"/>'
+            f'<circle r="26" fill="{DEEP}"/><circle r="13" fill="{GOLD}"/></g>'
+            f'<rect y="640" width="{W}" height="120" fill="{DEEP}"/>'
+            + t(BOLD, "Stare at the gold dot for 20 seconds.", 31, 600, 692, WHITE, "middle")
+            + t(BOLD, "Then look at your hand.", 31, 600, 735, GOLD, "middle"))
+    save("spiral.svg", W, H, "A turning spiral. Stare at the gold dot for 20 seconds, then look at your hand.",
+         "@keyframes r{to{transform:rotate(-360deg)}}", body)
 
 
-hero(); moire(); papers(); cards(); spiral()
+def contact():                              # deliberately still: the only panel that does not move
+    W, H = 1200, 440
+    save("contact.svg", W, H, "Your eyes were fooled twice. Your model shouldn't be. junaidahmedrupok@gmail.com", "",
+         t(BOLD, "Your eyes were fooled twice.", 54, 600, 128, DEEP, "middle")
+         + t(BOLD, "Your model shouldn't be.", 54, 600, 200, DEEP, "middle")
+         + f'<rect x="270" y="268" width="660" height="100" rx="50" fill="{DEEP}"/>'
+         + t(SEMI, "junaidahmedrupok@gmail.com", 38, 600, 331, WHITE, "middle"), GOLD)
+
+
+hero(); wheel(); papers(); cards(); spiral(); contact()
 for f in sorted(OUT.glob("*.svg")):
     print(f.name, f.stat().st_size // 1024, "KB")
