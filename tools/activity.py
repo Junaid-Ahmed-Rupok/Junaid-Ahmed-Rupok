@@ -45,7 +45,7 @@ def draw(u):
     for i, (name, v) in enumerate(top):
         w = 1104 * v / sum(q for _, q in top)
         bar += f'<rect x="{48+x:.1f}" y="188" width="{max(2, w-4):.1f}" height="16" rx="4" fill="{cols[i]}"/>'
-        leg += f'<circle cx="{56+i*222}" cy="240" r="7" fill="{cols[i]}"/><text x="{72+i*222}" y="247" font-size="20" fill="#a9bdd8">{esc(name)[:13]} {100*v/s:.0f}%</text>'
+        leg += f'<circle cx="{56+i*222}" cy="240" r="7" fill="{cols[i]}"/><text x="{72+i*222}" y="247" font-size="20" fill="#a9bdd8">{esc(name.replace("Jupyter Notebook", "Jupyter"))[:13]} {100*v/s:.0f}%</text>'
         x += w
     css = ("@keyframes s{0%,40%{transform:translateX(0)}100%{transform:translateX(1500px)}}.s{animation:s 6s ease-in-out infinite}"
            "@media (prefers-reduced-motion:reduce){*{animation:none!important}}")
