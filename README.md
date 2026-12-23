@@ -1,25 +1,62 @@
-<a href="https://junaid-ahmed-rupok.github.io/My-World/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/dusk-still.jpg" /><img src="./assets/dusk.webp" width="100%" alt="The name Junaid Ahmed glowing above a river at dusk, its light moving on the water" /></picture></a>
-
-<h3 align="center">I teach machines the difference between a cause and a reflection.</h3>
+<a href="https://junaid-ahmed-rupok.github.io/My-World/"><img src="./assets/hero.svg" width="100%" alt="Sarder Junaid Ahmed — causal machine learning, trustworthy AI, reproducible science" /></a>
 
 <p align="center">
-<a href="https://junaid-ahmed-rupok.github.io/My-World/">Portfolio</a> &nbsp;&nbsp;
-<a href="#papers">Papers</a> &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/sarder-junaid-ahmed-059b68240/">LinkedIn</a> &nbsp;&nbsp;
-<a href="mailto:junaidahmedrupok@gmail.com">Email</a> &nbsp;&nbsp;
-<a href="https://www.fiverr.com/junaid_rupok">Hire me</a> &nbsp;&nbsp;
-<a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/">Retro site</a>
+<sub>
+<a href="https://junaid-ahmed-rupok.github.io/My-World/"><b>PORTFOLIO</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/sarder-junaid-ahmed-059b68240/"><b>LINKEDIN</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+<a href="mailto:junaidahmedrupok@gmail.com"><b>EMAIL</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+<a href="#writing"><b>PAPERS</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+<a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/"><b>RETRO SITE</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+<a href="https://www.fiverr.com/junaid_rupok"><b>HIRE ME</b></a>
+</sub>
 </p>
 
 <br/>
 
-I'm Sarder Junaid Ahmed, a Research Assistant at the Center for Artificial Intelligence and Robotics (CAIR), Southeast University, Dhaka. I work on causal machine learning and trustworthy AI (artificial intelligence): models that reason about cause and effect, say how sure they are, treat people fairly, and give the same answer on someone else's machine.
+<img src="./assets/h-work.svg" width="100%" alt="01 — the work" />
 
-**I'm looking for a graduate position (M.Sc. or Ph.D.) to do this full time.** If that's your lab, [write to me](mailto:junaidahmedrupok@gmail.com).
+Most ML pipelines quietly skip the statistics. I don't.
 
-## Papers
+I work on **causal machine learning** and **trustworthy AI**: models that reason about cause and effect, carry honest uncertainty, treat people fairly, and give the same answer on someone else's machine. Before I believe a claim — a model's accuracy, a policy's effect, a paper's result — it has to survive a hypothesis test.
 
-Two best paper awards, 11 conference papers, one journal article, one invited book chapter, and three manuscripts under review.
+*Causal inference instead of correlation-shrugging. Calibrated uncertainty instead of point-estimate confidence. Reproducibility instead of "it ran on my machine."*
+
+<img src="./assets/numbers.svg" width="100%" alt="2 best paper awards · 11 peer-reviewed conference papers · 1 journal article · 1 invited Springer chapter · 3 manuscripts under review" />
+
+<br/><br/>
+
+<img src="./assets/h-built.svg" width="100%" alt="02 — things I built" />
+
+<p align="center">
+<a href="https://github.com/Junaid-Ahmed-Rupok/ReproHub"><img src="./assets/p-reprohub.svg" width="49%" alt="ReproHub" /></a>
+<a href="https://github.com/Junaid-Ahmed-Rupok/statistical-analysis-app"><img src="./assets/p-statspro.svg" width="49%" alt="StatsPro" /></a>
+<a href="https://github.com/Junaid-Ahmed-Rupok/smart-rag-chatbot"><img src="./assets/p-rag.svg" width="49%" alt="Smart RAG Chatbot" /></a>
+<a href="https://github.com/Junaid-Ahmed-Rupok/BD_Crime_Analysis"><img src="./assets/p-crime.svg" width="49%" alt="Crime Analytics" /></a>
+</p>
+
+<p align="center"><sub>
+<b>TRY THEM</b> &nbsp;—&nbsp;
+<a href="https://reproapp-8jb7vbhnqyltxq23bsr8xn.streamlit.app/">ReproHub</a> ·
+<a href="https://statistical-analysis-app-7axetqtx75ncuu7fr8irxj.streamlit.app/">StatsPro</a> ·
+<a href="https://smart-rag-chatbot-izxizdewwebpsrmhhufyxe.streamlit.app/">Smart RAG Chatbot</a>
+</sub></p>
+
+<details>
+<summary><b>Smaller things</b></summary>
+<br/>
+
+| | | |
+|:--|:--|:--|
+| [**IMDb Transformer**](https://github.com/Junaid-Ahmed-Rupok/imdb-transformer-sentiment) | PyTorch · DistilBERT | 87% accuracy; loss 0.44 → 0.16 in three epochs |
+| [**Economic Classification**](https://github.com/Junaid-Ahmed-Rupok/economic_status) | XGBoost | 98.3% accuracy sorting 150+ countries from World Bank data |
+| [**Enterprise Survey EDA**](https://github.com/Junaid-Ahmed-Rupok/_Annual_EnterPriese_survey_by_Junaid_Rupok) | Pandas · SciPy | ANOVA across 55,620 records and 117 industries |
+
+</details>
+
+<br/>
+
+<a id="writing"></a>
+<img src="./assets/h-writing.svg" width="100%" alt="03 — writing" />
 
 **Awarded**
 
@@ -40,13 +77,13 @@ Two best paper awards, 11 conference papers, one journal article, one invited bo
 - **RMA-BO: Regret-Minimizing Adaptive Bayesian Optimization**<br/>
   <sub>S.J. Ahmed, M.T. Islam Nahian, M.H.R. Kwoshik · SPECTRA 2026 · oral · [DOI](https://doi.org/10.5281/zenodo.21194394)</sub>
 - **Environmental Livability Assessment via Adaptive Bootstrap-Retrained SHAP and Statistically-Constrained Pareto Counterfactuals: A Cross-National Analysis**<br/>
-  <sub>S.J. Ahmed, M.T. Islam Nahian, M.H.R. Kwoshik · IEEE SPICSCON 2026, Bangladesh Army University of Engineering & Technology (BAUET) · presented · IEEE Xplore · [Code](https://github.com/Junaid-Ahmed-Rupok/country_environmental_livability_2019)</sub>
+  <sub>S.J. Ahmed, M.T. Islam Nahian, M.H.R. Kwoshik · IEEE SPICSCON 2026, BAUET · presented · IEEE Xplore · [Code](https://github.com/Junaid-Ahmed-Rupok/country_environmental_livability_2019)</sub>
 - **Machine Learning for Crime Classification: A Fairness-Aware Approach to Class Imbalance**<br/>
-  <sub>S.J. Ahmed, M.H.R. Kwoshik, M.T. Islam Nahian · IEEE SPICSCON 2026, Bangladesh Army University of Engineering & Technology (BAUET) · presented · IEEE Xplore · conference version of the journal article · [Code](https://github.com/Junaid-Ahmed-Rupok/__crime_project)</sub>
+  <sub>S.J. Ahmed, M.H.R. Kwoshik, M.T. Islam Nahian · IEEE SPICSCON 2026, BAUET · presented · IEEE Xplore · conference version of the journal article · [Code](https://github.com/Junaid-Ahmed-Rupok/__crime_project)</sub>
 - **DeepEnMap: Ordinal-Aware Multi-Modal Deep Learning for Energy Poverty Risk Mapping**<br/>
-  <sub>S.J. Ahmed · IEMIS 2026, University of British Columbia (UBC), Vancouver · accepted · Springer LNNS · [Code](https://github.com/Junaid-Ahmed-Rupok/DeepEnMap)</sub>
+  <sub>S.J. Ahmed · IEMIS 2026, UBC Vancouver · accepted · Springer LNNS · [Code](https://github.com/Junaid-Ahmed-Rupok/DeepEnMap)</sub>
 - **Density-Decoupled, Mask-Ablated Segmentation-Guided Diffusion for Controllable Mammography Synthesis: A Preliminary Study**<br/>
-  <sub>S.J. Ahmed · IEMIS 2026, University of British Columbia (UBC), Vancouver · accepted · Springer LNNS</sub>
+  <sub>S.J. Ahmed · IEMIS 2026, UBC Vancouver · accepted · Springer LNNS</sub>
 - **Auditing, Not Predicting: A Causal Bias-Decomposition Framework for Clinical Fairness, and a Cautionary Tale of Representation Collapse in A-ICF**<br/>
   <sub>S.J. Ahmed · IEEE OMLET 2026 · accepted · poster · IEEE Xplore · [Code](https://github.com/Junaid-Ahmed-Rupok/A-ICF-Amortized-Invariant-Causal-Fairness)</sub>
 - **FAI: Feature-Wise Adaptive Imputation via Downstream-Aware Method Selection**<br/>
@@ -73,53 +110,39 @@ Two best paper awards, 11 conference papers, one journal article, one invited bo
 
 </details>
 
-## Research tools
-
-- **[ReproHub](https://github.com/Junaid-Ahmed-Rupok/ReproHub)** re-runs a paper's statistics on the raw data and checks if its claims hold up. [Try it](https://reproapp-8jb7vbhnqyltxq23bsr8xn.streamlit.app/)
-- **[StatsPro](https://github.com/Junaid-Ahmed-Rupok/statistical-analysis-app)** turns an uploaded data file into a full statistical report, with ten tests and six models. [Try it](https://statistical-analysis-app-7axetqtx75ncuu7fr8irxj.streamlit.app/)
-- **[Smart RAG (retrieval-augmented generation) Chatbot](https://github.com/Junaid-Ahmed-Rupok/smart-rag-chatbot)** answers from your documents and cites the exact passage. [Try it](https://smart-rag-chatbot-izxizdewwebpsrmhhufyxe.streamlit.app/)
-- **[Dhaka Crime Types](https://github.com/Junaid-Ahmed-Rupok/BD_Crime_Analysis)** classifies incidents fairly when some classes are rare, shown on synthetic data. It grew into a journal article.
-
-<details>
-<summary><b>Smaller things</b></summary>
 <br/>
 
-| | | |
-|:--|:--|:--|
-| [**IMDb Transformer**](https://github.com/Junaid-Ahmed-Rupok/imdb-transformer-sentiment) | PyTorch · DistilBERT | 87% accuracy; loss 0.44 → 0.16 in three epochs |
-| [**Economic Classification**](https://github.com/Junaid-Ahmed-Rupok/economic_status) | XGBoost | 98.3% accuracy sorting 150+ countries from World Bank data |
-| [**Enterprise Survey Analysis**](https://github.com/Junaid-Ahmed-Rupok/_Annual_EnterPriese_survey_by_Junaid_Rupok) | Pandas · SciPy | Analysis of variance (ANOVA) across 55,620 records and 117 industries |
+<img src="./assets/h-now.svg" width="100%" alt="04 — now & before" />
 
-</details>
+**Now** — Research Assistant, Center for Artificial Intelligence and Robotics (CAIR), Southeast University. Robust, trustworthy AI; mentoring junior researchers in experimental design and scientific writing. Looking for graduate study (M.Sc. / Ph.D.) where I can do this at scale.
 
-## Apps, games and art
+**2026** — Research Trainee, Royal Scientific Publications. Mathematical content and worked solutions in Higher Mathematics for SSC/HSC guide books.
+
+**2022 – 2024** — Senior Researcher, Young Learners' Research Lab, RUET. Ran the lab's hypothesis-testing pipeline, mentored 5+ junior researchers, and made "reproducible" the default.
+
+**Always** — Free tutoring for underprivileged students: 10+ taught, four mentored into RUET / BUET / CUET, five guided to perfect board-exam GPAs.
+
+**Before the math** — a radio mic. I wrote and hosted a weekly late-night suspense show on Radio Kothabondhu, published a Bengali poetry collection (*Sob Odvuture*, 54 poems), and wrote and sang a few songs of my own. Storytelling and statistics turn out to want the same thing: something worth trusting.
+
+**Freelance** — I take on machine learning, AI chatbot, data analysis and research-experiment projects. [Hire me on Fiverr](https://www.fiverr.com/junaid_rupok).
+
+<sub>B.Sc. CSE, RUET &nbsp;·&nbsp; HSC / SSC 5.00 / 5.00 &nbsp;·&nbsp; IELTS 7.0</sub>
+
+<br/><br/>
+
+<img src="./assets/h-toolkit.svg" width="100%" alt="05 — toolkit" />
+
+```text
+models      pytorch · tensorflow · scikit-learn · xgboost · huggingface · langchain · faiss
+statistics  hypothesis testing · bootstrap · fdr control · bayesian & causal inference
+            uncertainty quantification · conformal prediction
+craft       python · docker · git · linux · streamlit · jupyter · latex
+```
+
+<br/>
+
+<a href="mailto:junaidahmedrupok@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build machine learning you can actually trust." /></a>
 
 <p align="center">
-<a href="https://junaid-ahmed-rupok.github.io/creative-hub/"><img src="./assets/creative-hub.webp" width="410" alt="Creative Hub, a site of Bengali poems, stories and songs" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/casefile"><img src="./assets/casefile.webp" width="410" alt="CASEFILE, a noir detective game" /></a>
-<a href="https://junaid-ahmed-rupok.github.io/the-last-shop/"><img src="./assets/last-shop.webp" width="410" alt="The Last Shop, a shop management game" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/resume-builder"><img src="./assets/seamline.webp" width="410" alt="Seamline, a resume builder" /></a>
+<img src="https://komarev.com/ghpvc/?username=Junaid-Ahmed-Rupok&label=visitors&color=14120f&style=flat-square" alt="Profile views" />
 </p>
-
-- **[Creative Hub](https://junaid-ahmed-rupok.github.io/creative-hub/)**: 182 Bengali poems, 12 stories and my songs.
-- **[CASEFILE](https://github.com/Junaid-Ahmed-Rupok/casefile)**: a detective game. Find who lied and who was only wrong.
-- **[The Last Shop](https://junaid-ahmed-rupok.github.io/the-last-shop/)**: thirty days to save a nearly bankrupt corner shop.
-- **[Seamline](https://github.com/Junaid-Ahmed-Rupok/resume-builder)**: a resume builder in English and Bangla that never invents experience.
-
-## About me
-
-- **Research:** Senior Researcher at the Young Learners' Research Lab, Rajshahi University of Engineering & Technology (RUET), 2022 to 2024. I ran the hypothesis-testing pipeline and mentored 5+ junior researchers.
-- **Teaching:** free tutoring for underprivileged students. 10+ taught, and four are now at RUET, Bangladesh University of Engineering and Technology (BUET) or Chittagong University of Engineering & Technology (CUET).
-- **Radio:** I wrote and hosted a weekly late-night suspense show on Radio Kothabondhu.
-- **Writing:** a published Bengali poetry collection, *Sob Odvuture* (54 poems), and a few songs of my own.
-- **Education:** B.Sc. in Computer Science & Engineering, RUET. International English Language Testing System (IELTS) 7.0.
-- **Freelance:** machine learning, chatbots, data analysis and research experiments, [on Fiverr](https://www.fiverr.com/junaid_rupok).
-
-**Tools:** Python, PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, LangChain, FAISS, Streamlit, Docker, Git, Linux, LaTeX<br/>
-**Methods:** causal and Bayesian inference, hypothesis testing, bootstrap, false discovery rate control, conformal prediction, uncertainty quantification
-
-<br/>
-
-<a href="mailto:junaidahmedrupok@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-still.jpg" /><img src="./assets/night.webp" width="100%" alt="Write to me: glowing words above the same river at night" /></picture></a>
-
-<p align="center"><a href="mailto:junaidahmedrupok@gmail.com">junaidahmedrupok@gmail.com</a></p>
