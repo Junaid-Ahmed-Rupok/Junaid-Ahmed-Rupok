@@ -34,8 +34,8 @@ BODY = Face("hanken-grotesk/files/hanken-grotesk-latin-500-normal.woff2")
 MONO = Face("jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2")
 
 
-def save(name, w, h, label, css, body, frame=True):
-    bg = f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="{PANEL}" stroke="{LINE}" stroke-width="2"/>' if frame else f'<rect width="{w}" height="{h}" fill="{BG}"/>'
+def save(name, w, h, label, css, body, page=None):
+    bg = f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="{PANEL}" stroke="{LINE}" stroke-width="2"/>' if not page else f'<rect width="{w}" height="{h}" fill="{page}"/>'
     (OUT / name).write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{escape(label)}</title>'
         f'<style>{css}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>'
@@ -43,20 +43,20 @@ def save(name, w, h, label, css, body, frame=True):
         f'<radialGradient id="o"><stop offset="0" stop-color="{BLUE}" stop-opacity=".38"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></radialGradient></defs>{bg}{body}</svg>\n')
 
 
-def typing():
+def typing(name="typing.svg", bg=BG, ink=TEXT, cur=HOT):
     W, H, S, T = 1200, 92, 33, 5
     says = ["I build AI that knows why, not just what.", "Causal machine learning.", "Fairness you can audit.", "Uncertainty you can trust."]
     css, body, tot = "@keyframes k{50%{opacity:0}}.k{animation:k 1s steps(1) infinite}", "", T * len(says)
     for i, s in enumerate(says):
-        path = MONO(s, S, W / 2, 57, TEXT, "middle", liga=False); w = MONO.w; x = (W - w) / 2; n = len(s)
+        path = MONO(s, S, W / 2, 57, ink, "middle", liga=False); w = MONO.w; x = (W - w) / 2; n = len(s)
         p = lambda sec: f"{100*(i*T+sec)/tot:.3f}%"
         # a cover the colour of the page slides off to type and back on to erase
         css += (f"@keyframes c{i}{{0%,{p(0.01)}{{transform:translateX(0);animation-timing-function:steps({n})}}{p(1.9)}{{transform:translateX({w:.1f}px);animation-timing-function:linear}}"
                 f"{p(4.2)}{{transform:translateX({w:.1f}px);animation-timing-function:steps({n})}}{p(4.9)},100%{{transform:translateX(0)}}}}"
                 f"@keyframes v{i}{{0%{{opacity:{int(i==0)}}}{'' if i==0 else p(-.001)+'{opacity:0}'}{p(0)}{{opacity:1}}{p(4.95)}{{opacity:1}}{p(4.96)},100%{{opacity:0}}}}"
                 f".c{i}{{animation:c{i} {tot}s infinite;transform:translateX({w if i==0 else 0:.1f}px)}}.v{i}{{animation:v{i} {tot}s infinite;opacity:{int(i==0)}}}")
-        body += f'<g class="v{i}">{path}<g class="c{i}"><rect x="{x-1:.1f}" y="10" width="{w+30:.1f}" height="70" fill="{BG}"/><rect class="k" x="{x+3:.1f}" y="27" width="15" height="38" fill="{HOT}"/></g></g>'
-    save("typing.svg", W, H, " ".join(says), css, body, frame=False)
+        body += f'<g class="v{i}">{path}<g class="c{i}"><rect x="{x-1:.1f}" y="10" width="{w+30:.1f}" height="70" fill="{bg}"/><rect class="k" x="{x+3:.1f}" y="27" width="15" height="38" fill="{cur}"/></g></g>'
+    save(name, W, H, " ".join(says), css, body, page=bg)
 
 
 def papers():
@@ -134,4 +134,4 @@ def shots():                                         # real screenshots in the s
         save(f"{name}.svg", 600, 494, f"{title}: {' '.join(lines)}", "@keyframes s{0%,55%{transform:translateX(0)}100%{transform:translateX(820px)}}.s{animation:s 7s ease-in-out infinite}", body)
 
 
-typing(); papers(); cards(); shots()
+typing(); typing("typing-light.svg", "#ffffff", "#12305f", "#e08a1e"); papers(); cards(); shots()

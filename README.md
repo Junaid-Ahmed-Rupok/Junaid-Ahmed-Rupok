@@ -1,6 +1,6 @@
 <a href="https://junaid-ahmed-rupok.github.io/My-World/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tunnel-still.jpg" /><img src="./assets/tunnel.webp" width="100%" alt="The name Junaid Ahmed in front of an endless flight through a glowing neural network" /></picture></a>
 
-<img src="./assets/typing.svg" width="100%" alt="I build AI that knows why, not just what. Causal machine learning. Fairness you can audit. Uncertainty you can trust." />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" /><img src="./assets/typing.svg" width="100%" alt="I build AI that knows why, not just what. Causal machine learning. Fairness you can audit. Uncertainty you can trust." /></picture>
 
 <p align="center">
 <a href="https://junaid-ahmed-rupok.github.io/My-World/"><b>Portfolio</b></a> &nbsp;&nbsp;
@@ -121,7 +121,7 @@ Try them live:
 
 <img src="https://raw.githubusercontent.com/Junaid-Ahmed-Rupok/Junaid-Ahmed-Rupok/output/activity.svg" width="100%" alt="Contributions, active days, longest streak, repositories and languages, updated daily" />
 
-<img src="https://raw.githubusercontent.com/Junaid-Ahmed-Rupok/Junaid-Ahmed-Rupok/output/snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph" />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Junaid-Ahmed-Rupok/Junaid-Ahmed-Rupok/output/snake-light.svg" /><img src="https://raw.githubusercontent.com/Junaid-Ahmed-Rupok/Junaid-Ahmed-Rupok/output/snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph" /></picture>
 
 ## About me
 

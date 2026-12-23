@@ -23,6 +23,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#ffc06a&color_dots=#16202f,#1c3a78,#2f5fd0,#5aa2ff,#8fdcff
+            dist/snake-light.svg?color_snake=#e08a1e&color_dots=#e9eef6,#b9d2ff,#7facff,#3f7cff,#1c3a78
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish to the output branch
