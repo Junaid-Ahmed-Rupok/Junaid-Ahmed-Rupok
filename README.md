@@ -1,25 +1,25 @@
-<a href="https://junaid-ahmed-rupok.github.io/My-World/"><img src="./assets/hero.svg" width="100%" alt="Junaid Ahmed. Causal machine learning and trustworthy AI. Dhaka, Bangladesh." /></a>
+<a href="https://junaid-ahmed-rupok.github.io/My-World/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/dusk-still.jpg" /><img src="./assets/dusk.webp" width="100%" alt="The name Junaid Ahmed glowing above a river at dusk, its light moving on the water" /></picture></a>
+
+<h3 align="center">I teach machines the difference between a cause and a reflection.</h3>
 
 <p align="center">
-<a href="https://junaid-ahmed-rupok.github.io/My-World/"><b>Portfolio</b></a> &nbsp;&nbsp;
-<a href="#papers"><b>Papers</b></a> &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/sarder-junaid-ahmed-059b68240/"><b>LinkedIn</b></a> &nbsp;&nbsp;
-<a href="mailto:junaidahmedrupok@gmail.com"><b>Email</b></a> &nbsp;&nbsp;
-<a href="https://www.fiverr.com/junaid_rupok"><b>Hire me</b></a> &nbsp;&nbsp;
-<a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/"><b>Retro site</b></a>
+<a href="https://junaid-ahmed-rupok.github.io/My-World/">Portfolio</a> &nbsp;&nbsp;
+<a href="#papers">Papers</a> &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/sarder-junaid-ahmed-059b68240/">LinkedIn</a> &nbsp;&nbsp;
+<a href="mailto:junaidahmedrupok@gmail.com">Email</a> &nbsp;&nbsp;
+<a href="https://www.fiverr.com/junaid_rupok">Hire me</a> &nbsp;&nbsp;
+<a href="https://junaid-ahmed-rupok.github.io/1797_Junaid_Portfolio/">Retro site</a>
 </p>
 
-<img src="./assets/wheel.svg" width="100%" alt="Eight dots look like a rolling wheel, but each one only moves in a straight line. Your brain made the wheel up. Machine learning models do the same with data. I build the tests that catch them." />
+<br/>
 
-I'm Sarder Junaid Ahmed, a Research Assistant at the Center for Artificial Intelligence and Robotics (CAIR), Southeast University, Dhaka. I build models that reason about cause and effect, say how sure they are, treat people fairly, and give the same answer on someone else's machine.
+I'm Sarder Junaid Ahmed, a Research Assistant at the Center for Artificial Intelligence and Robotics (CAIR), Southeast University, Dhaka. I work on causal machine learning and trustworthy AI (artificial intelligence): models that reason about cause and effect, say how sure they are, treat people fairly, and give the same answer on someone else's machine.
 
 **I'm looking for a graduate position (M.Sc. or Ph.D.) to do this full time.** If that's your lab, [write to me](mailto:junaidahmedrupok@gmail.com).
 
 ## Papers
 
-<img src="./assets/papers.svg" width="100%" alt="Sixteen swinging dots, one for each paper: 2 best paper award winners, 9 more conference papers, 1 journal article, 3 manuscripts under review, 1 invited book chapter." />
-
-<p align="center"><sub>One dot per paper. They drift apart, and every 72 seconds they line up again.</sub></p>
+Two best paper awards, 11 conference papers, one journal article, one invited book chapter, and three manuscripts under review.
 
 **Awarded**
 
@@ -75,19 +75,10 @@ I'm Sarder Junaid Ahmed, a Research Assistant at the Center for Artificial Intel
 
 ## Research tools
 
-<p align="center">
-<a href="https://github.com/Junaid-Ahmed-Rupok/ReproHub"><img src="./assets/p-reprohub.svg" width="410" alt="ReproHub: re-runs a paper's statistics on the raw data and checks if its claims hold up" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/statistical-analysis-app"><img src="./assets/p-statspro.svg" width="410" alt="StatsPro: upload a CSV, get a full statistical report" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/smart-rag-chatbot"><img src="./assets/p-rag.svg" width="410" alt="Smart RAG (retrieval-augmented generation) Chatbot: answers from your documents and cites the exact passage" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/BD_Crime_Analysis"><img src="./assets/p-crime.svg" width="410" alt="Dhaka Crime Types: fair classification when some classes are rare" /></a>
-</p>
-
-<p align="center">
-Try them live:
-<a href="https://reproapp-8jb7vbhnqyltxq23bsr8xn.streamlit.app/"><b>ReproHub</b></a>,
-<a href="https://statistical-analysis-app-7axetqtx75ncuu7fr8irxj.streamlit.app/"><b>StatsPro</b></a>,
-<a href="https://smart-rag-chatbot-izxizdewwebpsrmhhufyxe.streamlit.app/"><b>Smart RAG (retrieval-augmented generation) Chatbot</b></a>
-</p>
+- **[ReproHub](https://github.com/Junaid-Ahmed-Rupok/ReproHub)** re-runs a paper's statistics on the raw data and checks if its claims hold up. [Try it](https://reproapp-8jb7vbhnqyltxq23bsr8xn.streamlit.app/)
+- **[StatsPro](https://github.com/Junaid-Ahmed-Rupok/statistical-analysis-app)** turns an uploaded data file into a full statistical report, with ten tests and six models. [Try it](https://statistical-analysis-app-7axetqtx75ncuu7fr8irxj.streamlit.app/)
+- **[Smart RAG (retrieval-augmented generation) Chatbot](https://github.com/Junaid-Ahmed-Rupok/smart-rag-chatbot)** answers from your documents and cites the exact passage. [Try it](https://smart-rag-chatbot-izxizdewwebpsrmhhufyxe.streamlit.app/)
+- **[Dhaka Crime Types](https://github.com/Junaid-Ahmed-Rupok/BD_Crime_Analysis)** classifies incidents fairly when some classes are rare, shown on synthetic data. It grew into a journal article.
 
 <details>
 <summary><b>Smaller things</b></summary>
@@ -104,20 +95,18 @@ Try them live:
 ## Apps, games and art
 
 <p align="center">
-<a href="https://github.com/Junaid-Ahmed-Rupok/resume-builder"><img src="./assets/p-seamline.svg" width="410" alt="Seamline: resume builder in English and Bangla" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/casefile"><img src="./assets/p-casefile.svg" width="410" alt="CASEFILE: a noir detective game" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/the-last-shop"><img src="./assets/p-lastshop.svg" width="410" alt="The Last Shop: a shop management game with five endings" /></a>
-<a href="https://github.com/Junaid-Ahmed-Rupok/creative-hub"><img src="./assets/p-creative.svg" width="410" alt="Creative Hub: 182 Bengali poems, 12 stories and songs" /></a>
+<a href="https://junaid-ahmed-rupok.github.io/creative-hub/"><img src="./assets/creative-hub.webp" width="410" alt="Creative Hub, a site of Bengali poems, stories and songs" /></a>
+<a href="https://github.com/Junaid-Ahmed-Rupok/casefile"><img src="./assets/casefile.webp" width="410" alt="CASEFILE, a noir detective game" /></a>
+<a href="https://junaid-ahmed-rupok.github.io/the-last-shop/"><img src="./assets/last-shop.webp" width="410" alt="The Last Shop, a shop management game" /></a>
+<a href="https://github.com/Junaid-Ahmed-Rupok/resume-builder"><img src="./assets/seamline.webp" width="410" alt="Seamline, a resume builder" /></a>
 </p>
 
-<p align="center">
-Open now:
-<a href="https://junaid-ahmed-rupok.github.io/the-last-shop/"><b>play The Last Shop</b></a>,
-<a href="https://junaid-ahmed-rupok.github.io/creative-hub/"><b>visit Creative Hub</b></a>,
-<a href="https://github.com/Junaid-Ahmed-Rupok/resume-builder/releases"><b>download Seamline</b></a>
-</p>
+- **[Creative Hub](https://junaid-ahmed-rupok.github.io/creative-hub/)**: 182 Bengali poems, 12 stories and my songs.
+- **[CASEFILE](https://github.com/Junaid-Ahmed-Rupok/casefile)**: a detective game. Find who lied and who was only wrong.
+- **[The Last Shop](https://junaid-ahmed-rupok.github.io/the-last-shop/)**: thirty days to save a nearly bankrupt corner shop.
+- **[Seamline](https://github.com/Junaid-Ahmed-Rupok/resume-builder)**: a resume builder in English and Bangla that never invents experience.
 
-## The person
+## About me
 
 - **Research:** Senior Researcher at the Young Learners' Research Lab, Rajshahi University of Engineering & Technology (RUET), 2022 to 2024. I ran the hypothesis-testing pipeline and mentored 5+ junior researchers.
 - **Teaching:** free tutoring for underprivileged students. 10+ taught, and four are now at RUET, Bangladesh University of Engineering and Technology (BUET) or Chittagong University of Engineering & Technology (CUET).
@@ -131,10 +120,6 @@ Open now:
 
 <br/>
 
-## One last thing before you go
+<a href="mailto:junaidahmedrupok@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-still.jpg" /><img src="./assets/night.webp" width="100%" alt="Write to me: glowing words above the same river at night" /></picture></a>
 
-<img src="./assets/spiral.svg" width="100%" alt="A turning spiral. Stare at the gold dot for 20 seconds, then look at your hand." />
-
-<p align="center"><sub>Your hand should seem to swell or ripple. It is called the motion aftereffect. Skip this one if moving patterns make you dizzy or unwell.</sub></p>
-
-<a href="mailto:junaidahmedrupok@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Your eyes were fooled twice. Your model shouldn't be. Write to junaidahmedrupok@gmail.com" /></a>
+<p align="center"><a href="mailto:junaidahmedrupok@gmail.com">junaidahmedrupok@gmail.com</a></p>
